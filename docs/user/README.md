@@ -14,7 +14,7 @@ Community modules are modules provided by the Kyma community. Use them to enhanc
 > Unlike managed modules, community modules aren't automatically updated or maintained. You are fully responsible for managing community modules, including keeping them updated, monitoring their health, and handling any issues that arise.
 
 > [!WARNING]
-> In SAP BTP, Kyma runtime community modules aren't subject to the Service Level Agreement (SLA).
+> In SAP BTP, Kyma runtime community modules are not subject to the Service Level Agreement (SLA).
 
 ## Quick Install
 
