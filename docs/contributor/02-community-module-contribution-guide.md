@@ -6,16 +6,13 @@ You want to develop and contribute a community module to the Kyma ecosystem.
 
 Community modules are open-source extensions available to any Kyma user. They are self-managed and are not subject to the Service Level Agreement (SLA).
 
-> [!NOTE]
-> If you are building a production-grade feature delivered as part of the official SAP BTP, Kyma runtime offering, see the [Contribute Kyma Managed Modules](https://github.tools.sap/kyma/documentation/blob/main/docs/modularization/01-managed-module-contribution-guide.md) guide instead.
-
 ## Procedure
 
 Follow these steps to contribute a community module to SAP BTP, Kyma runtime.
 
 1. Design your module.
 
-   Define your module's Kubernetes operator, Custom Resource Definition (CRD), and module boundaries by following [Module Design Guidelines: API Design](https://github.com/kyma-project/lifecycle-manager/blob/main/docs/contributor/16-module-design-guidelines.md).
+   Define your module's Kubernetes operator, CustomResourceDefinition (CRD), and module boundaries by following [Module Design Guidelines: API Design](https://github.com/kyma-project/lifecycle-manager/blob/main/docs/contributor/16-module-design-guidelines.md).
 
    At this stage, you must make key decisions regarding:
 
