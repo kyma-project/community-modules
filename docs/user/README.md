@@ -80,5 +80,4 @@ Community modules are not automatically updated. For more information on how to 
 
 ## Contribute Community Modules
 
-You can develop and contribute your own module to the Kyma ecosystem. For guidelines, see [Contribute Kyma Community Modules](../contributor/02community-module-contribution-guide.md).
-
+You can develop and contribute your own module to the Kyma ecosystem. For guidelines, see [Contribute Kyma Community Modules](../contributor/02-community-module-contribution-guide.md).
