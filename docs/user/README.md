@@ -76,8 +76,8 @@ To delete a community module, use the following command:
 
 ## Update Community Modules
 
-Community modules are not automatically updated. For more information on how to keep your modules up-to-date with the latest security patches, bug fixes, and new features, see [Update Community Modules](update-modules.md).
+Community modules are not automatically updated. For more information on how to keep your modules up-to-date with the latest security patches, bug fixes, and new features, see [Update Community Modules](01-update-modules.md).
 
 ## Contribute Community Modules
 
-You can develop and contribute your own module to the Kyma ecosystem. For guidelines, see [Contribute Kyma Community Modules](../contributor/02-community-module-contribution-guide.md).
+You can develop and contribute your own module to the Kyma ecosystem. For guidelines, see [Contribute Kyma Community Modules](02-community-module-contribution-guide.md).
