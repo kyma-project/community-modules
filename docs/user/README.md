@@ -76,7 +76,7 @@ To delete a community module, use the following command:
 
 ## Update Community Modules
 
-Community modules are not automatically updated. For more information on how to keep your modules up-to-date with the latest security patches, bug fixes, and new features, see [Update Community Modules](update-modules.md).
+Community modules are not automatically updated. For more information on how to keep your modules up-to-date with the latest security patches, bug fixes, and new features, see [Update Community Modules](01-update-modules.md).
 
 ## Contribute Community Modules
 
